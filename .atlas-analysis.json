@@ -1,0 +1,185 @@
+{
+  "projectType": "saas",
+  "projectName": "FlexPrice",
+  "projectDescription": "Usage-based pricing and billing infrastructure for AI-native and SaaS companies",
+  "theme": "palm",
+  "primaryColor": "#7C3AED",
+  "lightColor": "#A78BFA",
+  "darkColor": "#5B21B6",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "architecture"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/metering",
+              "concepts/plans-and-pricing",
+              "concepts/subscriptions",
+              "concepts/credits-and-wallets",
+              "concepts/invoicing",
+              "concepts/feature-management"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/sending-events",
+              "guides/creating-plans",
+              "guides/managing-subscriptions",
+              "guides/credit-grants",
+              "guides/webhooks",
+              "guides/integrations"
+            ]
+          },
+          {
+            "group": "SDKs",
+            "pages": [
+              "sdks/overview",
+              "sdks/go",
+              "sdks/python",
+              "sdks/typescript",
+              "sdks/mcp-server"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/self-hosted",
+              "deployment/docker-compose",
+              "deployment/cloud"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Authentication",
+            "pages": [
+              "api-reference/authentication"
+            ]
+          },
+          {
+            "group": "Customers",
+            "pages": [
+              "api-reference/customers/create",
+              "api-reference/customers/get",
+              "api-reference/customers/list",
+              "api-reference/customers/update"
+            ]
+          },
+          {
+            "group": "Events",
+            "pages": [
+              "api-reference/events/create",
+              "api-reference/events/get",
+              "api-reference/events/list"
+            ]
+          },
+          {
+            "group": "Plans",
+            "pages": [
+              "api-reference/plans/create",
+              "api-reference/plans/get",
+              "api-reference/plans/list",
+              "api-reference/plans/update"
+            ]
+          },
+          {
+            "group": "Subscriptions",
+            "pages": [
+              "api-reference/subscriptions/create",
+              "api-reference/subscriptions/get",
+              "api-reference/subscriptions/list",
+              "api-reference/subscriptions/update",
+              "api-reference/subscriptions/cancel"
+            ]
+          },
+          {
+            "group": "Invoices",
+            "pages": [
+              "api-reference/invoices/create",
+              "api-reference/invoices/get",
+              "api-reference/invoices/list",
+              "api-reference/invoices/finalize"
+            ]
+          },
+          {
+            "group": "Credit Grants",
+            "pages": [
+              "api-reference/credit-grants/create",
+              "api-reference/credit-grants/get",
+              "api-reference/credit-grants/list"
+            ]
+          },
+          {
+            "group": "Wallets",
+            "pages": [
+              "api-reference/wallets/get",
+              "api-reference/wallets/list"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "api-reference/features/create",
+              "api-reference/features/get",
+              "api-reference/features/list",
+              "api-reference/features/check-access"
+            ]
+          },
+          {
+            "group": "Meters",
+            "pages": [
+              "api-reference/meters/create",
+              "api-reference/meters/get",
+              "api-reference/meters/list"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Real-time usage metering and event tracking",
+    "Flexible pricing plans (usage-based, seat-based, hybrid)",
+    "Prepaid credits and promotional credit grants",
+    "Feature entitlements and access control",
+    "Automated invoice generation and billing cycles",
+    "Multi-tenant architecture with environment isolation",
+    "Payment processor integrations (Stripe, Chargebee, Razorpay)",
+    "Temporal workflows for reliable billing operations",
+    "Self-hosted or cloud deployment options"
+  ],
+  "publicApiSurface": [
+    "POST /v1/events - Ingest usage events",
+    "POST /v1/customers - Create customer",
+    "GET /v1/customers - List customers",
+    "POST /v1/plans - Create pricing plan",
+    "GET /v1/plans - List plans",
+    "POST /v1/subscriptions - Create subscription",
+    "GET /v1/subscriptions - List subscriptions",
+    "POST /v1/invoices - Create invoice",
+    "GET /v1/invoices - List invoices",
+    "POST /v1/credit-grants - Create credit grant",
+    "GET /v1/wallets/{customer_id} - Get wallet balance",
+    "POST /v1/features - Create feature",
+    "GET /v1/features/check-access - Check feature access",
+    "POST /v1/meters - Create meter",
+    "GET /v1/meters - List meters",
+    "POST /v1/addons - Create addon",
+    "GET /v1/coupons - List coupons",
+    "POST /v1/payments - Create payment"
+  ]
+}
